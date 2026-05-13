@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #e63946;
+  --color-brand-orange: #f4722b;
+  --color-brand-light: #fff7f5;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f9fafb;
+  color: #111827;
+  margin: 0;
+  padding: 0;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #e63946 0%, #f4722b 100%);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(135deg, #e63946 0%, #f4722b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pill-active {
+  background: linear-gradient(135deg, #e63946 0%, #f4722b 100%);
+  color: #fff;
+}
+
+.card-icon-bg {
+  background: linear-gradient(135deg, rgba(230,57,70,0.12) 0%, rgba(244,114,43,0.12) 100%);
+}
+
+.tool-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(230,57,70,0.12);
+}
+
+.nav-link {
+  position: relative;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #e63946;
+}
+
+.share-btn {
+  background: linear-gradient(135deg, #e63946 0%, #f4722b 100%);
+  color: white;
+  border: none;
+  transition: opacity 0.2s, transform 0.15s;
+}
+
+.share-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.pill-btn {
+  transition: all 0.2s ease;
+}
+
+.pill-btn:hover:not(.pill-active) {
+  border-color: #e63946;
+  color: #e63946;
+}
+
+.feature-icon-wrap {
+  background: linear-gradient(135deg, rgba(230,57,70,0.1) 0%, rgba(244,114,43,0.1) 100%);
+  border-radius: 9999px;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.footer-social-icon:hover {
+  background: rgba(230,57,70,0.5);
+}
+
+.footer-link {
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #f4722b;
+}
+
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#e63946, #f4722b);
+  border-radius: 4px;
+}
